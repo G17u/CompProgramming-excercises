@@ -37,4 +37,4 @@ This repository is organized into folders. Since I use **Visual Studio**, you wi
 
 #### p.s. all the programs were done in 2025 and 2026, the year in the folders' names corresponds to the name of a certain exercise
 ---
-*Created by Giovanni Carducci - Passionate about Software Engineering & Algorithms.*
+*Created by Giovanni Carducci*
